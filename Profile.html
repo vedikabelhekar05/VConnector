@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="Profile.css">
+</head>
+
+<body>
+
+<div id="page">
+
+    <img
+    id="profile"
+    src="https://static.vecteezy.com/system/resources/thumbnails/037/468/797/small/user-icon-illustration-for-graphic-design-logo-web-site-social-media-mobile-app-ui-png.png">
+
+    <h1 id="username"></h1>
+
+    <p id="bioText">Bio</p>
+
+    <textarea
+    id="bioInput"
+    placeholder="Write your bio..."></textarea><br>
+
+    <br>
+
+    <button id="saveBio">
+        Save Bio
+    </button>
+
+    <br><br>
+
+    <div id="count">
+
+        <div class="box">
+            <h2 id="postcount">0</h2>
+            <p>Posts</p>
+        </div>
+
+        <div class="box">
+            <h2 id="connectioncount">0</h2>
+            <p>Connections</p>
+        </div>
+
+        <div class="box">
+            <h2 id="likecount">0</h2>
+            <p>Total Likes</p>
+        </div>
+
+    </div>
+
+</div>
+
+<hr>
+
+<h2>Create Post</h2>
+
+<input
+type="file"
+id="postFile"
+accept="image/*">
+
+<br><br>
+
+<textarea
+id="caption"
+placeholder="Write something about your post...">
+</textarea>
+
+<br><br>
+
+<button id="uploadPost">
+    Upload Post
+</button>
+
+<hr>
+
+<h2>My Posts</h2>
+
+<div id="myposts">
+
+    <!-- User posts appear here -->
+
+</div>
+
+<script src="Profile.js"></script>
+
+</body>
+
+</html>

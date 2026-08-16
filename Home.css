@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+}
+#logo{
+    height:200px;
+    width:200px;
+    margin-left: 640px;
+    margin-top: 120px;
+}
+#name{
+    margin-left: 655px;
+    color: white;
+}
+.click{
+    margin-left: 620px;
+    height: 40px;
+    width: 250px;
+    border-radius: 20px;
+    border: 3px dotted purple;
+    font-style:oblique;
+    font-variant:inherit;
+    color: purple;
+    font-family:sans-serif;
+    font-weight: bold;
+}
+.click:hover{
+    background-color: yellow;
+    box-shadow: 7px 7px 7px;
+}
+#quote{
+    margin-left: 623px;
+    color: white;
+}

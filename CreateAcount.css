@@ -1,0 +1,42 @@
+body{
+    background-color:Black;
+}
+#submit{
+    background-color:blue;
+    color: white;
+    font-weight: bold;
+    height: 30px;
+    width: 80px;
+    box-align: center;
+    margin-left: 170px;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10%;
+    transition: 0.2s;
+}
+#submit:hover{
+    background-color: green;
+}
+div{
+    box-align: center;
+    color: white;
+    height: 250px;
+    width: 450px;
+    background-color: purple;
+    border-radius: 10%;
+    background-size: cover;
+    padding: 20px;
+    padding-top: 30px;
+    margin-top: 200px;
+    margin-left: 530px;
+    font-size: 25px;
+    box-shadow: 5px 10px 15px;
+    transition: 0.3s;
+    border: 2px dotted red;
+}
+div:hover{
+    box-shadow: 10px 10px 10px;
+}
+*{
+    margin:10px;
+}
